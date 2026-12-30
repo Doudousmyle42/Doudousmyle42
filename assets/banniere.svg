@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Doudou Fall, développeur data et web, Dakar">
+<style>
+.n{font:700 76px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff}
+.s{font:400 29px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c9d6e8}
+.m{font:400 22px Consolas,'Courier New',monospace;fill:#ff8a70}
+.b{fill:#ff6f52;transform-box:fill-box;transform-origin:center;animation:v 1.8s ease-in-out infinite}
+@keyframes v{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.b{animation:none}}
+</style>
+<rect width="1200" height="300" rx="16" fill="#0f2442"/>
+<text class="m" x="64" y="72">Dakar, Sénégal</text>
+<text class="n" x="60" y="156">Doudou Fall</text>
+<text class="s" x="64" y="208">Data Science, intelligence artificielle</text>
+<text class="s" x="64" y="246">et développement web</text>
+<g><rect class="b" x="724" y="130" width="12" height="40" rx="6" style="animation-delay:0.00s"/><rect class="b" x="752" y="115" width="12" height="70" rx="6" style="animation-delay:-0.23s"/><rect class="b" x="780" y="95" width="12" height="110" rx="6" style="animation-delay:-0.46s"/><rect class="b" x="808" y="120" width="12" height="60" rx="6" style="animation-delay:-0.69s"/><rect class="b" x="836" y="80" width="12" height="140" rx="6" style="animation-delay:-0.92s"/><rect class="b" x="864" y="55" width="12" height="190" rx="6" style="animation-delay:-1.15s"/><rect class="b" x="892" y="90" width="12" height="120" rx="6" style="animation-delay:-1.38s"/><rect class="b" x="920" y="45" width="12" height="210" rx="6" style="animation-delay:-1.61s"/><rect class="b" x="948" y="75" width="12" height="150" rx="6" style="animation-delay:-1.84s"/><rect class="b" x="976" y="105" width="12" height="90" rx="6" style="animation-delay:-2.07s"/><rect class="b" x="1004" y="65" width="12" height="170" rx="6" style="animation-delay:-2.30s"/><rect class="b" x="1032" y="90" width="12" height="120" rx="6" style="animation-delay:-2.53s"/><rect class="b" x="1060" y="120" width="12" height="60" rx="6" style="animation-delay:-2.76s"/><rect class="b" x="1088" y="102.5" width="12" height="95" rx="6" style="animation-delay:-2.99s"/><rect class="b" x="1116" y="127.5" width="12" height="45" rx="6" style="animation-delay:-3.22s"/></g>
+</svg>
